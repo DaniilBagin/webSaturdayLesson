@@ -1,0 +1,231 @@
+@import url("default.css");
+@import url("fonts.css");
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "IBM";
+    background-color: #162831;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+} 
+
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body, input, a{
+    color: white;
+}
+
+h1{
+    font-size: 64px;
+}
+h2{
+    font-size: 42px;
+}
+h3{
+    font-size: 24px;  
+}
+h4{
+    font-size: 21px; 
+}
+h5{
+    font-size: 18px;
+}
+.btn{
+    padding: 8px 16px;
+    background-color:#018ABE;
+    border-radius: 4px;
+    transition: 300ms;
+    font-size: 14px;
+    font-weight: 600;
+}
+.btn.reverse{
+    background-color: white;
+    color: #018ABE;
+}
+.btn:hover{
+    filter: brightness(90%);
+}
+/* HEADER STYLES */
+header{
+    padding: 32px 0;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: #162831;
+}
+header nav{
+    gap: 32px;
+}
+nav a{
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: 300ms;
+}
+nav a:hover{
+    background-color: rgba(255,255,255, 0.2);
+}
+
+/* SECTION BANNER */
+
+.banner{
+    aspect-ratio: 2 / 1;
+    background-image: url("../img/swim.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.banner h1, .banner .flex-between{
+    width: 50%;
+    text-align: center;
+}
+
+section.container{
+    margin-bottom: 80px;
+    scroll-margin-top: 140px;
+}
+.title{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin: 0 auto;
+    width: fit-content;
+    margin-bottom: 80px;
+}
+.cards .col{
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cards .flex-between{
+    align-items: stretch;
+}
+.cards .card{
+    aspect-ratio: 4.1 / 2.5;
+    background-image: url("../img/swim.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 12px;
+
+    background-color: #018ABE;
+    background-blend-mode: soft-light;
+    filter: saturate(60%);
+
+    display: flex;
+    align-items: flex-end;
+}
+.cards .card h3{
+    padding: 0 50px 50px;
+}
+.cards .col:first-child .card{
+    aspect-ratio: 4.1 / 5.2;
+}
+
+.contacts .map{
+    aspect-ratio: 8.5 / 6;
+    width: 60%;
+}
+.contacts iframe{
+    border-radius: 12px;
+    width: 100%;
+    height: 100%;
+}
+.contacts .flex-between{
+    align-items: stretch;
+    gap: 8px;
+    
+}
+.contact-cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+}
+.contact-cards .card{
+    background-color: #018ABE;
+    padding: 32px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.card .heading{
+    font-weight: 600;
+}
+
+@media(max-width: 600px){
+    h1{
+        font-size: 24px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    h3{
+        font-size: 16px;
+    }
+    h4,h5,p{
+        font-size: 14px;
+    }
+
+    header nav.flex-between{
+        display: none;
+    }
+    .container, main{
+        padding: 0 16px;
+    }
+    header.container{
+        padding: 16px 0;
+    }
+    .logo {
+        width: 40px;
+    }
+    .banner h1, .banner .flex-between{
+        width: 80%;
+    }
+    section svg{
+        width: 18px;
+    }
+    section.container{
+        margin-bottom: 40px;
+    }
+    .title{
+        margin-bottom: 24px;
+    }
+    .cards .flex-between, .cards .col{
+        flex-direction: column;
+        gap: 16px;
+    }
+    .cards .col{
+        width: 100%;
+    }
+    .cards .col .card, .cards .col:first-child .card{
+        aspect-ratio: 2 / 1;
+    }
+    .cards .card h3{
+        padding: 0 20px 20px;
+    }
+    .contacts .flex-between{
+        flex-direction: column-reverse;
+        gap: 16px;
+    }
+    .contacts .map{
+        width: 100%;
+        aspect-ratio: 16 / 9;
+}
+}
